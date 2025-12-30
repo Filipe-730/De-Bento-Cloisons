@@ -1,15 +1,4 @@
-# De Bento Cloisons — Site
 
-**Versão:** Penúltima (fundo claro, menu lateral, páginas separadas)
-
-Este repositório contém o site estático **De Bento Cloisons**, desenvolvido em HTML e CSS puros.
-
----
-
-## 🚀 Publicar o site no GitHub Pages
-
-1. Faz *push* deste repositório para o GitHub:
-   ```bash
    git init
    git add .
    git commit -m "Versão inicial do site De Bento Cloisons"
